@@ -1,0 +1,2 @@
+food,5000.0,food
+Cinema,2000.0,flim
